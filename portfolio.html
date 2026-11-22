@@ -1100,6 +1100,53 @@ nav:hover{box-shadow:0 4px 24px rgba(0,122,255,.06)}
   </div>
 </section>
 
+<!-- AI-ENHANCED PROTOTYPING -->
+<section class="section" id="ai-prototyping" style="background:linear-gradient(160deg,#F5F8FF 0%,#EAF3FF 100%);position:relative;overflow:hidden">
+  <div class="section-inner" style="position:relative;z-index:1">
+    <!-- Header -->
+    <div style="text-align:center;margin-bottom:52px">
+      <div class="section-eyebrow">AI · UX Prototype</div>
+      <h2 class="section-title">AI-Enhanced <span class="dim">Prototyping</span></h2>
+      <p class="section-sub" style="margin:0 auto">Prototypes built faster with AI tools (Claude, ChatGPT, Gemini) — from idea to interactive flow.</p>
+    </div>
+
+    <!-- 4-phone row (replace each placeholder with a phone-card + video, same as the section above) -->
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:20px">
+
+      <div class="phone-card" onclick="openModal('Food-Delivery.mp4','Food Delivery','AI-Enhanced Prototype')">
+        <div class="phone-frame">
+          <div class="phone-notch-bar"></div>
+          <video autoplay muted loop playsinline class="phone-video">
+            <source src="Food-Delivery.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="phone-caption"><strong>Food Delivery</strong><span>AI-Enhanced Prototype</span></div>
+      </div>
+
+      <div class="phone-card" onclick="openModal('Unicity-Shop-Mall.mp4','Unicity Shop Mall','AI-Enhanced Prototype')">
+        <div class="phone-frame">
+          <div class="phone-notch-bar"></div>
+          <video autoplay muted loop playsinline class="phone-video">
+            <source src="Unicity-Shop-Mall.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="phone-caption"><strong>Unicity Shop Mall</strong><span>AI-Enhanced Prototype</span></div>
+      </div>
+
+      <div class="phone-card" style="cursor:default">
+        <div class="phone-frame" style="aspect-ratio:9/19;align-items:center;justify-content:center;color:#8E8EA0;font-size:12px;font-weight:600">Coming soon</div>
+        <div class="phone-caption"><strong>AI Prototype 3</strong><span>Flow name</span></div>
+      </div>
+
+      <div class="phone-card" style="cursor:default">
+        <div class="phone-frame" style="aspect-ratio:9/19;align-items:center;justify-content:center;color:#8E8EA0;font-size:12px;font-weight:600">Coming soon</div>
+        <div class="phone-caption"><strong>AI Prototype 4</strong><span>Flow name</span></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
 <!-- VIDEO MODAL -->
 <div id="videoModal" onclick="closeModal()" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.85);z-index:9999;align-items:center;justify-content:center;backdrop-filter:blur(8px)">
   <div onclick="event.stopPropagation()" style="position:relative;max-width:420px;width:90%;background:#111;border-radius:24px;overflow:hidden;box-shadow:0 40px 80px rgba(0,0,0,.6)">

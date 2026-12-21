@@ -663,6 +663,24 @@ nav:hover{box-shadow:0 4px 24px rgba(0,122,255,.06)}
     </div>
     <div class="skills-grid">
       <div class="skill-card">
+        <div class="skill-icon"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></div>
+        <div class="skill-name">Claude Cowork</div>
+        <div class="skill-track"><div class="skill-fill" style="width:90%"></div></div>
+        <div class="skill-pct">90%</div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon"><svg viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg></div>
+        <div class="skill-name">Claude Code</div>
+        <div class="skill-track"><div class="skill-fill" style="width:85%"></div></div>
+        <div class="skill-pct">85%</div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+        <div class="skill-name">ChatGPT</div>
+        <div class="skill-track"><div class="skill-fill" style="width:88%"></div></div>
+        <div class="skill-pct">88%</div>
+      </div>
+      <div class="skill-card">
         <div class="skill-icon"><svg viewBox="0 0 24 24" style="stroke-width:1.6"><path d="M5 5.5A3.5 3.5 0 0 1 8.5 2H12v7H8.5A3.5 3.5 0 0 1 5 5.5z"/><path d="M12 2h3.5a3.5 3.5 0 1 1 0 7H12V2z"/><path d="M12 12.5a3.5 3.5 0 1 1 7 0 3.5 3.5 0 0 1-7 0z"/><path d="M5 19.5A3.5 3.5 0 0 1 8.5 16H12v3.5a3.5 3.5 0 0 1-7 0z"/><path d="M5 12.5A3.5 3.5 0 0 1 8.5 9H12v7H8.5A3.5 3.5 0 0 1 5 12.5z"/></svg></div>
         <div class="skill-name">Figma</div>
         <div class="skill-track"><div class="skill-fill" style="width:100%"></div></div>
@@ -679,6 +697,18 @@ nav:hover{box-shadow:0 4px 24px rgba(0,122,255,.06)}
         <div class="skill-name">UI Design</div>
         <div class="skill-track"><div class="skill-fill" style="width:95%"></div></div>
         <div class="skill-pct">95%</div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg></div>
+        <div class="skill-name">UX Research</div>
+        <div class="skill-track"><div class="skill-fill" style="width:88%"></div></div>
+        <div class="skill-pct">88%</div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v1"/></svg></div>
+        <div class="skill-name">Personas</div>
+        <div class="skill-track"><div class="skill-fill" style="width:88%"></div></div>
+        <div class="skill-pct">88%</div>
       </div>
       <div class="skill-card">
         <div class="skill-icon"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><rect x="5" y="6" width="6" height="4" rx="1"/><rect x="13" y="6" width="6" height="2" rx="1"/><rect x="13" y="10" width="4" height="2" rx="1"/><rect x="5" y="12" width="14" height="2" rx="1"/><path d="M8 21h8M12 17v4"/></svg></div>
@@ -1110,8 +1140,8 @@ nav:hover{box-shadow:0 4px 24px rgba(0,122,255,.06)}
       <p class="section-sub" style="margin:0 auto">From idea to a working prototype in hours, not weeks — built with Claude.</p>
     </div>
 
-    <!-- 4-phone row (replace each placeholder with a phone-card + video, same as the section above) -->
-    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:20px">
+    <!-- 4-phone rows -->
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:44px 20px">
 
       <div class="phone-card" onclick="openModal('Food-Delivery.mp4','Food Delivery','AI-Enhanced Prototype')">
         <div class="phone-frame">
@@ -1151,6 +1181,46 @@ nav:hover{box-shadow:0 4px 24px rgba(0,122,255,.06)}
           </video>
         </div>
         <div class="phone-caption"><strong>Pay &amp; Top-up</strong><span>AI-Enhanced Prototype</span></div>
+      </div>
+
+      <div class="phone-card" onclick="openModal('E-Wallet.mp4','E-Wallet','AI-Enhanced Prototype')">
+        <div class="phone-frame">
+          <div class="phone-notch-bar"></div>
+          <video autoplay muted loop playsinline class="phone-video">
+            <source src="E-Wallet.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="phone-caption"><strong>E-Wallet</strong><span>AI-Enhanced Prototype</span></div>
+      </div>
+
+      <div class="phone-card" onclick="openModal('Beauty-Clinic.mp4','Beauty Clinic','AI-Enhanced Prototype')">
+        <div class="phone-frame">
+          <div class="phone-notch-bar"></div>
+          <video autoplay muted loop playsinline class="phone-video">
+            <source src="Beauty-Clinic.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="phone-caption"><strong>Beauty Clinic</strong><span>AI-Enhanced Prototype</span></div>
+      </div>
+
+      <div class="phone-card" onclick="openModal('Luxury-Real-Estate.mp4','Luxury Real Estate','AI-Enhanced Prototype')">
+        <div class="phone-frame">
+          <div class="phone-notch-bar"></div>
+          <video autoplay muted loop playsinline class="phone-video">
+            <source src="Luxury-Real-Estate.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="phone-caption"><strong>Luxury Real Estate</strong><span>AI-Enhanced Prototype</span></div>
+      </div>
+
+      <div class="phone-card" onclick="openModal('Logistics.mp4','Logistics','AI-Enhanced Prototype')">
+        <div class="phone-frame">
+          <div class="phone-notch-bar"></div>
+          <video autoplay muted loop playsinline class="phone-video">
+            <source src="Logistics.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="phone-caption"><strong>Logistics</strong><span>AI-Enhanced Prototype</span></div>
       </div>
 
     </div>
